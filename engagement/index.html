@@ -306,11 +306,16 @@ html:has(#date-reveal:not([hidden])) {scroll-padding-top:var(--date-heading-clea
     .date-person{margin:0 auto 18px}.date-person-name{font:inherit;margin:0;color:var(--wine);overflow-wrap:normal;word-break:normal}.date-parent-relation{font:italic 12px/1.4 var(--serif);color:var(--muted);margin:8px 0 5px}.date-parent-names{font:clamp(12px,3.2vw,14px)/1.55 var(--sans);color:var(--ink);margin:0;white-space:pre-line;overflow-wrap:normal;word-break:normal}.date-amp{font:italic 23px/1.2 var(--serif);color:var(--gold);margin:4px 0 20px}.date-couple{max-width:100%!important;margin-bottom:18px!important}#celebration{mix-blend-mode:normal}#family-content>.ceremony{padding:0;background:none;border:0;box-shadow:none}.date-reveal .reveal-next{white-space:normal}
 </style>
 <style id="approved-invitation-copy">
+#names-page{width:var(--safe-w);max-width:100%;min-height:0;padding:0;aspect-ratio:auto;gap:0;text-align:center;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#names-page .hero-copy{width:100%;max-width:100%;min-width:0}
+#names-page .hero-copy>*{max-width:100%;overflow-wrap:break-word}
 #names-page .eyebrow{font:italic clamp(12px,calc(var(--art-w) * .035),18px)/1.4 var(--serif);letter-spacing:0;text-transform:none;margin:0 auto 8px;color:var(--wine)}
 #names-page .hero-blessing,#names-page .hero-message,#names-page .hero-welcome{font-size:clamp(11px,calc(var(--art-w) * .027),14px);line-height:1.4;color:var(--muted);margin:7px auto}
-#names-page h1{font-size:clamp(27px,calc(var(--art-w) * .078),43px);line-height:1.15;margin:8px 0;overflow-wrap:normal;word-break:normal;text-wrap:balance}
-#names-page .hero-invite-couple{font:600 clamp(21px,calc(var(--art-w) * .06),32px)/1.25 var(--serif);color:var(--wine);margin:7px auto}
+#names-page .hero-hosts{font:500 clamp(12px,calc(var(--art-w) * .035),17px)/1.35 var(--sans);color:var(--muted);margin:5px auto}
+#names-page h1{font:600 clamp(28px,calc(var(--art-w) * .09),54px)/1.04 var(--serif);color:var(--wine);margin:12px auto;overflow-wrap:break-word;word-break:normal;text-wrap:balance}
+#names-page h1 .amp{font-size:.5em;line-height:1.25;font-weight:400}
 #names-page .hero-welcome{max-width:31ch}
+@media(max-width:350px){#names-page .hero-copy>p{margin-block:4px}#names-page h1{margin-block:8px}#names-page .hero-scroll{margin-top:7px}}
 #closing-page>h2{display:block;margin:0 auto 12px;max-width:21ch}
 </style>
 </head>
@@ -359,8 +364,8 @@ html:has(#date-reveal:not([hidden])) {scroll-padding-top:var(--date-heading-clea
   <main id="invitation" hidden>
     <header class="nav"><span class="monogram" data-monogram>P & P</span><span class="nav-note">The beginning of forever</span><div class="journey-nav" id="journey-nav"><button class="icon-button" id="journey-back" type="button" aria-label="Previous invitation page" hidden>←</button><span><strong id="journey-label">Our beginning</strong><small id="journey-progress">1 / 5</small></span></div><div class="nav-actions"><button class="icon-button" id="share-top" type="button" aria-label="Share invitation"><svg aria-hidden="true"><use href="#share-icon"/></svg></button></div></header>
     <section class="hero" id="names-page" aria-labelledby="couple-title">
-      <div class="hero-copy"><p class="eyebrow">Two hearts, one beautiful beginning.</p><p class="hero-blessing">With the blessings of our families,</p><h1 id="couple-title" data-text="senders">Niranjan &amp; Amrutha</h1><p class="hero-message" data-text="message">warmly invite you and your family
-to celebrate the engagement of</p><p class="hero-invite-couple"><span data-text="groomShort">Prudhvi</span> &amp; <span data-text="brideShort">Pragathi</span>.</p><p class="hero-welcome">Your presence and blessings will make this special occasion even more memorable.</p><a class="hero-scroll" href="#date-reveal">OPEN OUR INVITATION<span aria-hidden="true">↓</span></a></div>
+      <div class="hero-copy"><p class="eyebrow">Two hearts, one beautiful beginning.</p><p class="hero-blessing">With the blessings of our families,</p><p class="hero-hosts" data-text="senders">Niranjan &amp; Amrutha</p><p class="hero-message" data-text="message">warmly invite you and your family
+to celebrate the engagement of</p><h1 id="couple-title"><span data-text="groomShort">Prudhvi</span><span class="amp">&amp;</span><span data-text="brideShort">Pragathi</span></h1><p class="hero-welcome">Your presence and blessings will make this special occasion even more memorable.</p><a class="hero-scroll" href="#date-reveal">OPEN OUR INVITATION<span aria-hidden="true">↓</span></a></div>
       <div class="arch"><span class="arch-top">Together, with love</span><svg class="rings arch-art" aria-hidden="true"><use href="#ring-art"/></svg><div class="arch-bottom">A promise today.<br>A lifetime of tomorrows.</div><img class="couple-photo" id="couple-photo" alt="Prudhvi and Pragathi" hidden><div class="leaf-art arch-leaf"><svg aria-hidden="true"><use href="#botanical"/></svg></div><div class="leaf-art arch-leaf left"><svg aria-hidden="true"><use href="#botanical"/></svg></div></div>
     </section>
     <section class="date-reveal" id="date-reveal" data-revealed="false" hidden aria-labelledby="pull-title">
